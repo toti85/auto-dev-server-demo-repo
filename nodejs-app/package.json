@@ -1,0 +1,11 @@
+{
+  "name": "auto-dev-server-nodejs-demo",
+  "version": "1.0.0",
+  "description": "Demo Node.js app for auto-dev-server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Toti85",
+  "license": "MIT"
+}
